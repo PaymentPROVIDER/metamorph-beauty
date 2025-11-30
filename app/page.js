@@ -347,14 +347,29 @@ export default function MetamorphBeautyPremium() {
   const [email, setEmail] = useState("");
   const [code, setCode] = useState("");
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
   const [langMenuOpen, setLangMenuOpen] = useState(false);
 
   const t = translations[lang];
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSending(true);
+    try {
+      const response = await fetch("https://formspree.io/f/meoyeggp", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email, code, language: lang })
+      });
+      if (response.ok) {
+        setSubmitted(true);
+      }
+    } catch (error) {
+      console.error(error);
+    }
+    setSending(false);
   };
+
 
   return (
     <div className="min-h-screen bg-[#F5F0FA] flex flex-col items-center p-0">
