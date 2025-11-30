@@ -18,15 +18,35 @@ const translations = {
       title: "Our premium services",
       hair: {
         title: "Hair Transplant",
-        text: "Advanced FUE, Sapphire FUE, DHI methods and hairline reconstruction. Natural effect and lasting results."
+        text: "Advanced FUE, Sapphire FUE, DHI methods and hairline reconstruction. Natural effect and lasting results.",
+        items: ["FUE Method", "Sapphire FUE", "DHI Method", "Hairline Reconstruction", "Beard Transplant", "Eyebrow Transplant"]
       },
       dental: {
         title: "Aesthetic Dentistry",
-        text: "Premium veneers, titanium implants, complete Hollywood Smile reconstructions. Perfect smile within reach."
+        text: "Premium veneers, titanium implants, complete Hollywood Smile reconstructions. Perfect smile within reach.",
+        items: ["Hollywood Smile", "Dental Veneers", "Dental Implants", "Teeth Whitening", "Dental Crowns", "Smile Design"]
       },
       plastic: {
         title: "Plastic Surgery",
-        text: "Aesthetic and reconstructive procedures at the highest level — breast, body, face. Discretion and professionalism."
+        text: "Aesthetic and reconstructive procedures at the highest level — breast, body, face. Discretion and professionalism.",
+        categories: {
+          breast: {
+            title: "Breast Aesthetics",
+            items: ["Breast Augmentation", "Breast Reduction", "Breast Lift", "Breast Fat Injection", "Gynecomastia"]
+          },
+          body: {
+            title: "Body Aesthetics",
+            items: ["Tummy Tuck", "Liposuction", "Arm Lift", "Thigh Lift", "Mommy Makeover", "Abdominal Etching"]
+          },
+          face: {
+            title: "Face Aesthetics",
+            items: ["Rhinoplasty", "Face Lift", "Eyelid Surgery", "Neck Lift", "Bichectomy", "Ear Correction"]
+          },
+          butt: {
+            title: "Butt Aesthetics",
+            items: ["Brazilian Butt Lift", "Butt Lift", "Butt Implants"]
+          }
+        }
       }
     },
     why: {
@@ -65,15 +85,35 @@ const translations = {
       title: "Nuestros servicios premium",
       hair: {
         title: "Trasplante de Cabello",
-        text: "Métodos avanzados FUE, Sapphire FUE, DHI y reconstrucción de línea capilar. Efecto natural y resultados duraderos."
+        text: "Métodos avanzados FUE, Sapphire FUE, DHI y reconstrucción de línea capilar. Efecto natural y resultados duraderos.",
+        items: ["Método FUE", "Sapphire FUE", "Método DHI", "Reconstrucción de Línea", "Trasplante de Barba", "Trasplante de Cejas"]
       },
       dental: {
         title: "Odontología Estética",
-        text: "Carillas premium, implantes de titanio, reconstrucciones completas Hollywood Smile. Sonrisa perfecta al alcance."
+        text: "Carillas premium, implantes de titanio, reconstrucciones completas Hollywood Smile. Sonrisa perfecta al alcance.",
+        items: ["Hollywood Smile", "Carillas Dentales", "Implantes Dentales", "Blanqueamiento", "Coronas Dentales", "Diseño de Sonrisa"]
       },
       plastic: {
         title: "Cirugía Plástica",
-        text: "Procedimientos estéticos y reconstructivos al más alto nivel — pecho, cuerpo, rostro. Discreción y profesionalismo."
+        text: "Procedimientos estéticos y reconstructivos al más alto nivel — pecho, cuerpo, rostro. Discreción y profesionalismo.",
+        categories: {
+          breast: {
+            title: "Estética de Senos",
+            items: ["Aumento de Senos", "Reducción de Senos", "Levantamiento de Senos", "Lipofilling de Senos", "Ginecomastia"]
+          },
+          body: {
+            title: "Estética Corporal",
+            items: ["Abdominoplastia", "Liposucción", "Lifting de Brazos", "Lifting de Muslos", "Mommy Makeover", "Marcación Abdominal"]
+          },
+          face: {
+            title: "Estética Facial",
+            items: ["Rinoplastia", "Lifting Facial", "Blefaroplastia", "Lifting de Cuello", "Bichectomía", "Otoplastia"]
+          },
+          butt: {
+            title: "Estética de Glúteos",
+            items: ["Brazilian Butt Lift", "Lifting de Glúteos", "Implantes de Glúteos"]
+          }
+        }
       }
     },
     why: {
@@ -112,15 +152,35 @@ const translations = {
       title: "Unsere Premium-Dienstleistungen",
       hair: {
         title: "Haartransplantation",
-        text: "Fortschrittliche FUE-, Saphir-FUE-, DHI-Methoden und Haarlinienrekonstruktion. Natürlicher Effekt und dauerhafte Ergebnisse."
+        text: "Fortschrittliche FUE-, Saphir-FUE-, DHI-Methoden und Haarlinienrekonstruktion. Natürlicher Effekt und dauerhafte Ergebnisse.",
+        items: ["FUE-Methode", "Saphir FUE", "DHI-Methode", "Haarlinien-Rekonstruktion", "Barttransplantation", "Augenbrauentransplantation"]
       },
       dental: {
         title: "Ästhetische Zahnmedizin",
-        text: "Premium-Veneers, Titan-Implantate, komplette Hollywood-Smile-Rekonstruktionen. Perfektes Lächeln in Reichweite."
+        text: "Premium-Veneers, Titan-Implantate, komplette Hollywood-Smile-Rekonstruktionen. Perfektes Lächeln in Reichweite.",
+        items: ["Hollywood Smile", "Zahnveneers", "Zahnimplantate", "Zahnaufhellung", "Zahnkronen", "Smile Design"]
       },
       plastic: {
         title: "Plastische Chirurgie",
-        text: "Ästhetische und rekonstruktive Eingriffe auf höchstem Niveau — Brust, Körper, Gesicht. Diskretion und Professionalität."
+        text: "Ästhetische und rekonstruktive Eingriffe auf höchstem Niveau — Brust, Körper, Gesicht. Diskretion und Professionalität.",
+        categories: {
+          breast: {
+            title: "Brustästhetik",
+            items: ["Brustvergrößerung", "Brustverkleinerung", "Bruststraffung", "Brust-Lipofilling", "Gynäkomastie"]
+          },
+          body: {
+            title: "Körperästhetik",
+            items: ["Bauchdeckenstraffung", "Fettabsaugung", "Armstraffung", "Oberschenkelstraffung", "Mommy Makeover", "Bauchmuskel-Modellierung"]
+          },
+          face: {
+            title: "Gesichtsästhetik",
+            items: ["Nasenkorrektur", "Facelifting", "Lidstraffung", "Halsstraffung", "Wangenreduktion", "Ohrenkorrektur"]
+          },
+          butt: {
+            title: "Gesäßästhetik",
+            items: ["Brazilian Butt Lift", "Gesäßstraffung", "Gesäßimplantate"]
+          }
+        }
       }
     },
     why: {
@@ -159,15 +219,35 @@ const translations = {
       title: "Nasze usługi premium",
       hair: {
         title: "Transplantacja włosów",
-        text: "Zaawansowane metody FUE, Saphire FUE, DHI i rekonstrukcja linii włosów. Naturalny efekt i trwałe rezultaty."
+        text: "Zaawansowane metody FUE, Saphire FUE, DHI i rekonstrukcja linii włosów. Naturalny efekt i trwałe rezultaty.",
+        items: ["Metoda FUE", "Sapphire FUE", "Metoda DHI", "Rekonstrukcja linii", "Przeszczep brody", "Przeszczep brwi"]
       },
       dental: {
         title: "Stomatologia estetyczna",
-        text: "Licówki premium, implanty tytanowe, pełne rekonstrukcje uśmiechu Hollywood Smile. Perfekcyjny uśmiech w zasięgu ręki."
+        text: "Licówki premium, implanty tytanowe, pełne rekonstrukcje uśmiechu Hollywood Smile. Perfekcyjny uśmiech w zasięgu ręki.",
+        items: ["Hollywood Smile", "Licówki", "Implanty", "Wybielanie", "Korony", "Projektowanie uśmiechu"]
       },
       plastic: {
         title: "Chirurgia plastyczna",
-        text: "Zabiegi estetyczne i rekonstrukcyjne na najwyższym poziomie — piersi, ciało, twarz. Dyskrecja i profesjonalizm."
+        text: "Zabiegi estetyczne i rekonstrukcyjne na najwyższym poziomie — piersi, ciało, twarz. Dyskrecja i profesjonalizm.",
+        categories: {
+          breast: {
+            title: "Estetyka piersi",
+            items: ["Powiększanie piersi", "Redukcja piersi", "Lifting piersi", "Lipofilling piersi", "Ginekomastia"]
+          },
+          body: {
+            title: "Estetyka ciała",
+            items: ["Abdominoplastyka", "Liposukcja", "Lifting ramion", "Lifting ud", "Mommy Makeover", "Rzeźbienie brzucha"]
+          },
+          face: {
+            title: "Estetyka twarzy",
+            items: ["Rhinoplastyka", "Lifting twarzy", "Plastyka powiek", "Lifting szyi", "Bichektomia", "Korekta uszu"]
+          },
+          butt: {
+            title: "Estetyka pośladków",
+            items: ["Brazilian Butt Lift", "Lifting pośladków", "Implanty pośladków"]
+          }
+        }
       }
     },
     why: {
@@ -206,15 +286,35 @@ const translations = {
       title: "Наши премиум-услуги",
       hair: {
         title: "Пересадка волос",
-        text: "Передовые методы FUE, Sapphire FUE, DHI и реконструкция линии роста волос. Естественный эффект и долговременные результаты."
+        text: "Передовые методы FUE, Sapphire FUE, DHI и реконструкция линии роста волос. Естественный эффект и долговременные результаты.",
+        items: ["Метод FUE", "Sapphire FUE", "Метод DHI", "Реконструкция линии", "Пересадка бороды", "Пересадка бровей"]
       },
       dental: {
         title: "Эстетическая стоматология",
-        text: "Премиум-виниры, титановые импланты, полная реконструкция улыбки Hollywood Smile. Идеальная улыбка в пределах досягаемости."
+        text: "Премиум-виниры, титановые импланты, полная реконструкция улыбки Hollywood Smile. Идеальная улыбка в пределах досягаемости.",
+        items: ["Hollywood Smile", "Виниры", "Импланты", "Отбеливание", "Коронки", "Дизайн улыбки"]
       },
       plastic: {
         title: "Пластическая хирургия",
-        text: "Эстетические и реконструктивные процедуры на высшем уровне — грудь, тело, лицо. Конфиденциальность и профессионализм."
+        text: "Эстетические и реконструктивные процедуры на высшем уровне — грудь, тело, лицо. Конфиденциальность и профессионализм.",
+        categories: {
+          breast: {
+            title: "Эстетика груди",
+            items: ["Увеличение груди", "Уменьшение груди", "Подтяжка груди", "Липофилинг груди", "Гинекомастия"]
+          },
+          body: {
+            title: "Эстетика тела",
+            items: ["Абдоминопластика", "Липосакция", "Подтяжка рук", "Подтяжка бёдер", "Mommy Makeover", "Моделирование пресса"]
+          },
+          face: {
+            title: "Эстетика лица",
+            items: ["Ринопластика", "Подтяжка лица", "Блефаропластика", "Подтяжка шеи", "Бишектомия", "Коррекция ушей"]
+          },
+          butt: {
+            title: "Эстетика ягодиц",
+            items: ["Brazilian Butt Lift", "Подтяжка ягодиц", "Импланты ягодиц"]
+          }
+        }
       }
     },
     why: {
@@ -296,18 +396,28 @@ export default function MetamorphBeautyPremium() {
       </div>
 
       {/* HERO SECTION */}
-      <section className="w-full bg-[#C9B8D9] py-20 px-6 text-center">
-        <img
-          src="/logo.png"
-          alt="Metamorph Beauty Logo"
-          className="mx-auto mb-6 w-52 h-auto"
-        />
-        <h1 className="text-5xl font-light tracking-wide text-[#C5A028]">
-          {t.hero.title}
-        </h1>
-        <p className="text-[#5D4E6D] mt-4 text-xl font-light">
-          {t.hero.subtitle}
-        </p>
+      <section
+        className="w-full py-20 px-6 text-center relative"
+        style={{
+          backgroundImage: "url('/hero-bg.jpg')",
+          backgroundSize: "cover",
+          backgroundPosition: "center"
+        }}
+      >
+        <div className="absolute inset-0 bg-[#C9B8D9]/70"></div>
+        <div className="relative z-10">
+          <img
+            src="/logo.png"
+            alt="Metamorph Beauty Logo"
+            className="mx-auto mb-6 w-52 h-auto"
+          />
+          <h1 className="text-5xl font-light tracking-wide text-[#C5A028]">
+            {t.hero.title}
+          </h1>
+          <p className="text-[#5D4E6D] mt-4 text-xl font-light">
+            {t.hero.subtitle}
+          </p>
+        </div>
       </section>
 
       {/* O NAS */}
@@ -326,44 +436,105 @@ export default function MetamorphBeautyPremium() {
           {t.services.title}
         </h2>
         <div className="grid gap-10 md:grid-cols-3">
-          
-          {/* Karta 1 */}
-          <div className="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 border-t-4 border-[#C5A028]">
-            <div className="w-12 h-12 bg-[#C9B8D9] rounded-full flex items-center justify-center mb-4">
-              <span className="text-[#C5A028] text-2xl">✦</span>
+
+          {/* Karta 1 - Hair Transplant */}
+          <div
+            className="relative p-8 rounded-2xl shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 border-t-4 border-[#C5A028] overflow-hidden"
+            style={{
+              backgroundImage: "url('/hair-transplant-bg.jpg')",
+              backgroundSize: "cover",
+              backgroundPosition: "center"
+            }}
+          >
+            <div className="absolute inset-0 bg-white/85"></div>
+            <div className="relative z-10">
+              <div className="w-12 h-12 bg-[#C9B8D9] rounded-full flex items-center justify-center mb-4">
+                <span className="text-[#C5A028] text-2xl">✦</span>
+              </div>
+              <h3 className="text-2xl font-semibold mb-3 text-[#C5A028]">
+                {t.services.hair.title}
+              </h3>
+              <p className="text-[#6B5B7A] text-sm leading-relaxed mb-4">
+                {t.services.hair.text}
+              </p>
+              <ul className="space-y-1">
+                {t.services.hair.items.map((item, idx) => (
+                  <li key={idx} className="text-[#5D4E6D] text-sm flex items-center gap-2">
+                    <span className="text-[#C5A028] text-xs">●</span>
+                    {item}
+                  </li>
+                ))}
+              </ul>
             </div>
-            <h3 className="text-2xl font-semibold mb-3 text-[#C5A028]">
-              {t.services.hair.title}
-            </h3>
-            <p className="text-[#6B5B7A] text-sm leading-relaxed">
-              {t.services.hair.text}
-            </p>
           </div>
 
-          {/* Karta 2 */}
-          <div className="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 border-t-4 border-[#C5A028]">
-            <div className="w-12 h-12 bg-[#C9B8D9] rounded-full flex items-center justify-center mb-4">
-              <span className="text-[#C5A028] text-2xl">✦</span>
+          {/* Karta 2 - Aesthetic Dentistry */}
+          <div
+            className="relative p-8 rounded-2xl shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 border-t-4 border-[#C5A028] overflow-hidden"
+            style={{
+              backgroundImage: "url('/hair-transplant-bg.jpg')",
+              backgroundSize: "cover",
+              backgroundPosition: "center"
+            }}
+          >
+            <div className="absolute inset-0 bg-white/85"></div>
+            <div className="relative z-10">
+              <div className="w-12 h-12 bg-[#C9B8D9] rounded-full flex items-center justify-center mb-4">
+                <span className="text-[#C5A028] text-2xl">✦</span>
+              </div>
+              <h3 className="text-2xl font-semibold mb-3 text-[#C5A028]">
+                {t.services.dental.title}
+              </h3>
+              <p className="text-[#6B5B7A] text-sm leading-relaxed mb-4">
+                {t.services.dental.text}
+              </p>
+              <ul className="space-y-1">
+                {t.services.dental.items.map((item, idx) => (
+                  <li key={idx} className="text-[#5D4E6D] text-sm flex items-center gap-2">
+                    <span className="text-[#C5A028] text-xs">●</span>
+                    {item}
+                  </li>
+                ))}
+              </ul>
             </div>
-            <h3 className="text-2xl font-semibold mb-3 text-[#C5A028]">
-              {t.services.dental.title}
-            </h3>
-            <p className="text-[#6B5B7A] text-sm leading-relaxed">
-              {t.services.dental.text}
-            </p>
           </div>
 
-          {/* Karta 3 */}
-          <div className="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 border-t-4 border-[#C5A028]">
-            <div className="w-12 h-12 bg-[#C9B8D9] rounded-full flex items-center justify-center mb-4">
-              <span className="text-[#C5A028] text-2xl">✦</span>
+          {/* Karta 3 - Plastic Surgery */}
+          <div
+            className="relative p-8 rounded-2xl shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 border-t-4 border-[#C5A028] overflow-hidden"
+            style={{
+              backgroundImage: "url('/hair-transplant-bg.jpg')",
+              backgroundSize: "cover",
+              backgroundPosition: "center"
+            }}
+          >
+            <div className="absolute inset-0 bg-white/85"></div>
+            <div className="relative z-10">
+              <div className="w-12 h-12 bg-[#C9B8D9] rounded-full flex items-center justify-center mb-4">
+                <span className="text-[#C5A028] text-2xl">✦</span>
+              </div>
+              <h3 className="text-2xl font-semibold mb-3 text-[#C5A028]">
+                {t.services.plastic.title}
+              </h3>
+              <p className="text-[#6B5B7A] text-sm leading-relaxed mb-4">
+                {t.services.plastic.text}
+              </p>
+              <div className="space-y-3">
+                {Object.values(t.services.plastic.categories).map((category, idx) => (
+                  <div key={idx}>
+                    <h4 className="text-[#5D4E6D] font-semibold text-sm mb-1">{category.title}</h4>
+                    <ul className="space-y-0.5">
+                      {category.items.map((item, itemIdx) => (
+                        <li key={itemIdx} className="text-[#6B5B7A] text-xs flex items-center gap-2">
+                          <span className="text-[#C5A028] text-xs">●</span>
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
             </div>
-            <h3 className="text-2xl font-semibold mb-3 text-[#C5A028]">
-              {t.services.plastic.title}
-            </h3>
-            <p className="text-[#6B5B7A] text-sm leading-relaxed">
-              {t.services.plastic.text}
-            </p>
           </div>
 
         </div>
